@@ -3,7 +3,9 @@ EMCO is the Embeddable Multi Console Object. It is in many respects the successo
 You also only got one of them. But there are plenty of situations where you might want a tabbed console object for displaying information, especially in combination with something like fText's TableMaker to aid in displaying the information.
 
 # How does it work?
-Largely, it works like any Geyser object would. You make a new one using EMCO:new() and pass it a table of constraints, as well as the Geyser object to use as its parent. The brief example I used for my first smoke tests may serve as a decent example. Also see [Valid Constraints](https://github.com/demonnic/EMCO/wiki/Valid-Constraints)
+Largely, it works like any Geyser object would. You make a new one using EMCO:new() and pass it a table of constraints, as well as the Geyser object to use as its parent. The brief example I used for my first smoke tests may serve as a decent example. 
+<br>Also see [Valid Constraints](https://github.com/demonnic/EMCO/wiki/Valid-Constraints)
+<br>For function information, see the [API Docs](https://demonnic.github.io/EMCO/index.html)
 ```lua
 testCon = Geyser.Container:new({
   x = "0",
@@ -36,5 +38,5 @@ testEMCO = EMCO:new({
 	
 }, testCon)
 ```
-This creates a container in the top-left corner with the overall dimensions I want, then creates an EMCO bound to that container. It then looks a little something like this:
+This creates a container in the top-left corner with the overall dimensions I want, then creates an EMCO bound to that container. It then looks a little something like this:<br>
 [[images/testEMCO.png]]
