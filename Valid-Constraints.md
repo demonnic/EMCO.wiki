@@ -6,7 +6,7 @@ Below is a lua table which shows all the valid settings for constraints, as well
 
   blankLine = false,                   -- put a blank line between appends/echos?
 
-  scrollbas = false,                   -- enable scrollbars for the miniconsoles?
+  scrollbars = false,                   -- enable scrollbars for the miniconsoles?
 
   customTimestampColor = false,        -- if showing timestamps, use a custom color?
 
