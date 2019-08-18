@@ -38,5 +38,5 @@ testEMCO = EMCO:new({
 	
 }, testCon)
 ```
-This creates a container in the top-left corner with the overall dimensions I want, then creates an EMCO bound to that container. It then looks a little something like this:<br>
+This creates a container in the top-left corner with the overall dimensions I want, then creates an EMCO bound to that container. It then looks a little something like this(after a bit of test echos):<br>
 [[images/testEMCO.png]]
