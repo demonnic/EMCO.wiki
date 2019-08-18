@@ -4,6 +4,10 @@ Below is a lua table which shows all the valid settings for constraints, as well
 {
   timestamp = false,                   -- display timestamps on the miniconsoles?
 
+  blankLine = false,                   -- put a blank line between appends/echos?
+
+  scrollbas = false,                   -- enable scrollbars for the miniconsoles?
+
   customTimestampColor = false,        -- if showing timestamps, use a custom color?
 
   mapTab = false,                      -- should we attach the Mudlet Map to this EMCO?
