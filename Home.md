@@ -1,5 +1,5 @@
 # What is EMCO?
-EMCO is the Embeddable Multi Console Object. It is in many respects the successor to YATCO, the tabbed chat solution I wrote ages ago. It's always had some shortcomings though, especially when it comes to embedding it within an existing UI.
+EMCO is the Embeddable Multi Console Object. It is in many respects the successor to YATCO, the tabbed chat solution I wrote ages ago. YATCO's always had some shortcomings though, especially when it comes to embedding it within an existing UI.
 You also only got one of them. But there are plenty of situations where you might want a tabbed console object for displaying information, especially in combination with something like fText's TableMaker to aid in displaying the information.
 
 # How does it work?
