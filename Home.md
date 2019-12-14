@@ -40,3 +40,15 @@ testEMCO = EMCO:new({
 ```
 This creates a container in the top-left corner with the overall dimensions I want, then creates an EMCO bound to that container. It then looks a little something like this(after a bit of test echos):<br>
 [[images/testEMCO.png]]
+
+# Ready made pkg
+I have an xml which takes all the defaults from the old YATCO and gives them to you in an editable script object named `DefaultYATCOConversion`. This will allow all the old instructions for YATCO to work, as it creates the EMCO object at demonnic.chat , which is the same place all the old YATCO commands used to be.
+
+First install the newest release from [the releases page](https://github.com/demonnic/EMCO/releases) and then install [THIS](https://demonnic.github.io/defaultYATCOconversion.xml) and it will create the old default YATCO container in the top right corner. You can then edit the items in the `DefaultYATCOConversion` script object to move the box around. Then if you wanted to trigger off of, say `(City): Somebody says 'Something or other'` and put it in the `City` tab, you could make a begin of line substring trigger for `(City): ` and in the script box put:
+
+```lua
+selectCurrentLine()
+demonnic.chat:append("City")
+deselect()
+resetFormat()
+```
