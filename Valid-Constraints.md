@@ -69,6 +69,8 @@ Below is a lua table which shows all the valid settings for constraints, as well
 
   consoles = { "All" },                -- List of tabs for the EMCO
 
+  allTabExclusions = {},               -- List of tabs which you don't want to have included in the allTab. 
+
   tabHeight = 25,                      -- How many pixels high should the tabs be?
 
   autoWrap = true,                     -- Use autowrap for the miniconsoles?
