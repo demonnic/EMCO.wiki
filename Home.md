@@ -18,24 +18,23 @@ local stylesheet = [[background-color: rgb(0,180,0,255); border-width: 1px; bord
 local istylesheet = [[background-color: rgb(60,60,60,255); border-width: 1px; border-style: solid; border-color: gold; border-radius: 10px;]]
 testEMCO = EMCO:new({
   x = "0",
-	y = "0",
-	width = "100%",
-	height = "100%",
-	allTab = true,
-	allTabName = "All",
-	gap = 2,
-	consoleColor = "blue",
-	consoles = {
-	  "Guild",
-		"All", 
-		"Local",
-		"Map",
-	},
-	mapTabName = "Map",
-	mapTab = true,
-	activeTabCSS = stylesheet,
-	inactiveTabCSS = istylesheet,
-	
+  y = "0",
+  width = "100%",
+  height = "100%",
+  allTab = true,
+  allTabName = "All",
+  gap = 2,
+  consoleColor = "blue",
+  consoles = {
+    "Guild",
+    "All", 
+    "Local",
+    "Map",
+  },
+  mapTabName = "Map",
+  mapTab = true,
+  activeTabCSS = stylesheet,
+  inactiveTabCSS = istylesheet,
 }, testCon)
 ```
 This creates a container in the top-left corner with the overall dimensions I want, then creates an EMCO bound to that container. It then looks a little something like this(after a bit of test echos):<br>
