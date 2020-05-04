@@ -37,6 +37,10 @@ Below is a lua table which shows all the valid settings for constraints, as well
 
   fontSize = 9,                        -- What fontSize to use for the miniconsoles?
 
+  font = "Ubuntu Mono",                -- What font to use for the miniconsoles?
+
+  tabFont = "Bitstream Vera Sans",     -- What font to use for the tab text?
+
   activeTabCSS = "",                   -- What CSS to use for the active tab? set to "" to use Color settings instead
 
   inactiveTabCSS = "",                 -- What CSS to use for the inactive tab? set to "" to use Color settings instead
