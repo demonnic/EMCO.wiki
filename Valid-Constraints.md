@@ -81,5 +81,12 @@ Below is a lua table which shows all the valid settings for constraints, as well
 
   wrapAt = 300,                        -- Number of characters to wrap at, if autoWrap is turned off.
 
+  topMargin = 0,                       -- additional margin between the top of the miniconsoles and the top of the container they sit in.
+
+  leftMargin = 0,                      -- additional margin on the left side of the miniconsoles.
+
+  bottomMargin = 0,                    -- additional margin on the bottom of the miniconsoles.
+
+  rightMargin = 0,                     -- additional margin on the right side of the miniconsoles.
 }
 ```
