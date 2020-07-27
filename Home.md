@@ -5,7 +5,7 @@ You also only got one of them. But there are plenty of situations where you migh
 # How does it work?
 Largely, it works like any Geyser object would. You make a new one using EMCO:new() and pass it a table of constraints, as well as the Geyser object to use as its parent. The brief example I used for my first smoke tests may serve as a decent example. 
 <br>Also see [Valid Constraints](https://github.com/demonnic/EMCO/wiki/Valid-Constraints)
-<br>For function information, see the [API Docs](https://demonnic.github.io/EMCO/index.html)
+<br>For function information, see the [API Docs](https://demonnic.github.io/mdk/current/classes/EMCO.html)
 ```lua
 testCon = Geyser.Container:new({
   x = "0",
