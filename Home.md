@@ -9,9 +9,9 @@ Largely, it works like any Geyser object would. You make a new one using EMCO:ne
 ```lua
 testCon = Geyser.Container:new({
   x = "0",
-	y = "0",
-	height = "600px",
-	width = "295px",
+  y = "0",
+  height = "600px",
+  width = "295px",
 })
 
 local stylesheet = [[background-color: rgb(0,180,0,255); border-width: 1px; border-style: solid; border-color: gold; border-radius: 10px;]]
