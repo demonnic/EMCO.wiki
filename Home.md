@@ -19,6 +19,7 @@ testCon = Geyser.Container:new({
 local stylesheet = [[background-color: rgb(0,180,0,255); border-width: 1px; border-style: solid; border-color: gold; border-radius: 10px;]]
 local istylesheet = [[background-color: rgb(60,60,60,255); border-width: 1px; border-style: solid; border-color: gold; border-radius: 10px;]]
 testEMCO = EMCO:new({
+  name = "testEMCO",
   x = "0",
   y = "0",
   width = "100%",
